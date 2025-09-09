@@ -1,0 +1,103 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/unity_static_splash"
+    android:padding="16dp">
+    <ImageView
+        android:id="@+id/back_anim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/backlight"
+        />
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/logo"
+        android:layout_centerHorizontal="true"
+        android:text="QuickQuizzer"
+        android:textSize="24sp"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="90dp" />
+    <TextView
+        android:id="@+id/contact_info2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/logo"
+        android:layout_centerHorizontal="true"
+        android:text="quickquizzer1@gmail.com"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="68dp" />
+    <TextView
+        android:id="@+id/dev"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logo"
+        android:layout_centerHorizontal="true"
+        android:text="Developed by"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="48dp" />
+
+    <TextView
+        android:id="@+id/dev_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dev"
+        android:layout_centerHorizontal="true"
+        android:text="Rupa Kumari"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp" />
+    <TextView
+        android:id="@+id/dev_roll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dev_name"
+        android:layout_centerHorizontal="true"
+        android:text="Roll No: 24MCA02535"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp" />
+    <TextView
+        android:id="@+id/dev_name2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dev_roll"
+        android:layout_centerHorizontal="true"
+        android:text="Lakshmi Kumari"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/dev_roll2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dev_name2"
+        android:layout_centerHorizontal="true"
+        android:text="Roll No: 24MCA02516"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/contact_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dev_roll2"
+        android:layout_centerHorizontal="true"
+        android:text="MCA Semester1"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp" />
+</RelativeLayout>

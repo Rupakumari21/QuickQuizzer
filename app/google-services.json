@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "36485925619",
+    "project_id": "quickquizzer-d2451",
+    "storage_bucket": "quickquizzer-d2451.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36485925619:android:1c75b9ab84aeafd3560586",
+        "android_client_info": {
+          "package_name": "com.example.quickquizzer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU_57lbSFGWhu-E3WUvRtLh2P9OcnHDmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

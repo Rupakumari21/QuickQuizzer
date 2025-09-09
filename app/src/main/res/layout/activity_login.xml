@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:background="@drawable/unity_static_splash" android:padding="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="130dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center">
+
+        <ImageView
+            android:id="@+id/back_anim2"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/backlight"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/welcome"
+            android:layout_width="186dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="136dp"
+            android:text="@string/welcome"
+            android:textColor="@android:color/white"
+            android:textSize="24sp" />
+    </RelativeLayout>
+    <EditText android:textColor="@color/white" android:textColorHint="@color/teal_200" android:layout_gravity="center" android:id="@+id/email" android:paddingTop="70dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Email"/>
+    <EditText android:textColor="@color/white" android:textColorHint="@color/teal_200" android:layout_gravity="center" android:id="@+id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Password" android:inputType="textPassword"/>
+    <RelativeLayout android:layout_gravity="center" android:layout_width="200dp" android:layout_height="80dp">
+        <ImageView android:layout_gravity="center" android:id="@+id/profileImageView" android:visibility="gone" android:layout_width="100dp" android:layout_height="100dp" android:contentDescription="Profile Picture"/>
+        <com.google.android.gms.common.SignInButton android:layout_gravity="center" android:id="@+id/googleSignInButton" android:layout_width="200dp" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Sign in with Google" android:visibility="gone"/>
+        <ImageView android:id="@+id/lightBeam4" android:layout_width="100dp" android:layout_height="80dp" android:layout_marginTop="16dp" android:src="@drawable/mbridge_splash_btn_light" android:layout_alignParentTop="true" android:visibility="gone"/>
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center" android:layout_width="200dp" android:layout_height="80dp">
+        <Button android:layout_gravity="center" android:id="@+id/loginButton" android:background="@drawable/glassy_button" android:layout_width="200dp" android:layout_height="80dp" android:layout_marginTop="16dp" android:text="Login"/>
+        <ImageView android:id="@+id/lightBeam" android:layout_width="100dp" android:layout_height="80dp" android:layout_marginTop="16dp" android:src="@drawable/mbridge_splash_btn_light" android:layout_alignParentTop="true"/>
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center" android:layout_width="200dp" android:layout_height="80dp">
+        <Button android:layout_gravity="center" android:id="@+id/signupButton" android:background="@drawable/glassy_button" android:layout_width="200dp" android:layout_height="80dp" android:layout_marginTop="8dp" android:text="Sign Up"/>
+        <ImageView android:id="@+id/lightBeam2" android:layout_width="100dp" android:layout_height="80dp" android:layout_marginTop="16dp" android:src="@drawable/mbridge_splash_btn_light" android:layout_alignParentTop="true"/>
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center" android:layout_width="200dp" android:layout_height="80dp">
+        <Button android:layout_gravity="center" android:id="@+id/guestButton" android:background="@drawable/glassy_button" android:layout_width="200dp" android:layout_height="80dp" android:layout_marginTop="8dp" android:text="Guest"/>
+        <ImageView android:id="@+id/lightBeam3" android:layout_width="100dp" android:layout_height="80dp" android:layout_marginTop="16dp" android:src="@drawable/mbridge_splash_btn_light" android:layout_alignParentTop="true"/>
+    </RelativeLayout>
+</LinearLayout>

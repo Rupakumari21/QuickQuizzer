@@ -1,0 +1,29 @@
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <translate
+        android:fromXDelta="-10%"
+        android:toXDelta="100%"
+        android:fromYDelta="0%"
+        android:toYDelta="0%"
+        android:duration="5000"
+        android:repeatCount="infinite"
+        android:repeatMode="reverse" />
+    <alpha xmlns:android="http://schemas.android.com/apk/res/android"
+        android:interpolator="@android:anim/decelerate_interpolator"
+        android:duration="@android:integer/config_mediumAnimTime"
+        android:fromAlpha="-1"
+        android:toAlpha="1"/>
+    <scale android:interpolator="@android:anim/decelerate_interpolator"
+        android:duration="@integer/abc_config_activityDefaultDur"
+        android:pivotX="50%"
+        android:pivotY="100%"
+        android:fromXScale="0.9"
+        android:toXScale="1"
+        android:fromYScale="0.9"
+        android:toYScale="1"/>
+    <alpha android:interpolator="@android:anim/decelerate_interpolator"
+        android:duration="@integer/abc_config_activityShortDur"
+        android:fromAlpha="0"
+        android:toAlpha="1"/>
+
+
+</set>
