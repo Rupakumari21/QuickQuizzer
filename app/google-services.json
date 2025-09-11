@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "65448881651",
+    "firebase_url": "https://quickquizzer-10b9f-default-rtdb.firebaseio.com",
+    "project_id": "quickquizzer-10b9f",
+    "storage_bucket": "quickquizzer-10b9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:65448881651:android:04319be6371a1930fd3686",
+        "android_client_info": {
+          "package_name": "com.example.quickquizzer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "65448881651-pl6fqbjp3l4pj705r99s7h6c04v9o43g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-TeBbXtecQgeo022S-xhGttzZ0AI0GHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "65448881651-pl6fqbjp3l4pj705r99s7h6c04v9o43g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
